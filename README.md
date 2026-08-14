@@ -36,7 +36,7 @@ These apply to **any** AI system — classic ML, GenAI, RAG, or agents.
 | Logging from day 1 | Debug faster later | Use structured logging (JSON logs) instead of plain `print()` statements. |
 
 ### 1.2 Data Practices
-
+.
 - **Data validation**: Check schema, types, missing values before training/inference (tools: Great Expectations, Pandera).
 - **Data versioning**: Know exactly which data version produced which model/output.
 - **PII handling**: Mask or remove personal data before storing logs or training data.
